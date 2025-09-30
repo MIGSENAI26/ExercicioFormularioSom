@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+    <title>Quiz de Matemática e Ciências Naturais</title>
+</head>
+<body>
+    <header>
+        <h1>Quiz de Matemática e Ciências Naturais</h1>
+    </header>
+<!-- --------------------- -->
+    <main>
+        <h2>Olá amigos! Divirtam-se com as perguntas!</h2> <br>
+        <form id="quiz-form">
+            <!-- Matemática (Algebra) -->
+            <div class="question">
+                <h3>Questão 1: Determine o resultado da divisão entre esses dois polinômios:  <br> (x<sup>3</sup> + y<sup>3</sup>) / (x + y)</h3> <br>
+                <label><input type="radio" name="q1" value="A" onclick="desabilitarOptions('q1'), playSound()"> x<sup>2</sup> - xy + y <sup>2</sup></label> <br>
+                <label><input type="radio" name="q1" value="B" onclick="desabilitarOptions('q1'), playSound()"> x<sup>2</sup> + y<sup>2</sup> </label> <br>
+                <label><input type="radio" name="q1" value="C" onclick="desabilitarOptions('q1'), playSound()"> (xy)<sup>2</sup> - xy </label> <br>
+                <label><input type="radio" name="q1" value="D" onclick="desabilitarOptions('q1'), playSound()"> x<sup>2</sup> + 2xy + y <sup>2</sup></label> <br>
+                <label><input type="radio" name="q1" value="E" onclick="desabilitarOptions('q1'), playSound()"> (xy)<sup>3</sup></label>
+            </div>
+            <!-- Matemática (Função do 2° grau) -->
+            <div class="question">
+                <h3>Questão 2: Determine o par ordenado que indica o marco zero da função quadrática f(x) = -x<sup>2</sup> + 2x + 8:</h3> <br>
+                <div class="image"><img src="./image/q2.png" alt="Gráfico da Função quadrática" id="imageQ2"> <br> <br></div>
+                <label><input type="radio" name="q2" value="A" onclick="desabilitarOptions('q2'), playSound()"> (-2, -8)</label> <br>
+                <label><input type="radio" name="q2" value="B" onclick="desabilitarOptions('q2'), playSound()"> (8, 0) </label> <br>
+                <label><input type="radio" name="q2" value="C" onclick="desabilitarOptions('q2'), playSound()"> (0, 8) </label> <br>
+                <label><input type="radio" name="q2" value="D" onclick="desabilitarOptions('q2'), playSound()"> (1, 9) </label> <br>
+                
+                <label><input type="radio" name="q2" value="E" onclick="desabilitarOptions('q2'), playSound()"> (-2, 4) </label>
+            </div>
+
+            <!-- Matemática (Geometria) -->
+            <div class="question">
+                <h3>Questão 3: Calcule o volume de uma pirâmide de base quadrada considerando os dados a seguir:</h3> <br>
+                <p><i>Diagonal da base = 18 &Sqrt; 2</i></p>
+                <p><i>Geratriz da pirâmide = 15</i></p> <br>
+                <label><input type="radio" name="q3" value="A" onclick="desabilitarOptions('q3'), playSound()"> 3000</label> <br>
+                <label><input type="radio" name="q3" value="B" onclick="desabilitarOptions('q3'), playSound()"> 594 &Sqrt; 2</label> <br>
+                <label><input type="radio" name="q3" value="C" onclick="desabilitarOptions('q3'), playSound()"> 894 &Sqrt; 2</label> <br>
+                <label><input type="radio" name="q3" value="D" onclick="desabilitarOptions('q3'), playSound()"> 1296</label> <br>
+                
+                <label><input type="radio" name="q3" value="E" onclick="desabilitarOptions('q3'), playSound()"> 248</label>
+            </div>
+
+            <!-- Física (Circuito elétrico) -->
+            <div class="question">
+                <h3>Questão 4: Um robô utilizado em missões de resgate precisa de um sistema de aquecimento em ambientes de baixa temperatura para proteger seus sensores e circuitos internos. O sistema de aquecimento esquematizado abaixo foi projetado para funcionar com 160 V, e utiliza uma resistência de 40 Ω, o que garante que a corrente elétrica no circuito seja de 4 A.</h3> <br>
+                <div class="image"><img src="./image/q4.png" alt="Circuito" id="imageQ4"> <br></div>
+                <h3>Porém, durante uma missão em campo, será utilizada uma fonte de 250 V. Para que o aquecimento permaneça adequado (mesmo tempo, mesma temperatura), a corrente de 4 A deve ser mantida. Para isso, será necessário adicionar ao circuito um resistor com valor adequado. Que valor de resistência deve ser adicionado e em que configuração?</h3> <br>
+                <label><input type="radio" name="q4" value="A" onclick="desabilitarOptions('q4'), playSound()"> 22,5 em paralelo</label> <br>
+                <label><input type="radio" name="q4" value="B" onclick="desabilitarOptions('q4'), playSound()"> 22,5 em série</label> <br>
+                <label><input type="radio" name="q4" value="C" onclick="desabilitarOptions('q4'), playSound()"> 71,1 em paralelo</label> <br>
+                <label><input type="radio" name="q4" value="D" onclick="desabilitarOptions('q4'), playSound()"> 71,1 em série</label> <br>
+                
+                <label><input type="radio" name="q4" value="E" onclick="desabilitarOptions('q4'), playSound()"> 101,1 em paralelo</label>
+            </div>
+
+            <!-- Astronomia e Astrofísica (Esfera Celeste) -->
+            <div class="question">
+                <h3>Questão 5: A Terceira Lei de Kepler afirma que o quadrado do período P de revolução de um planeta de massa m ao redor do Sol é diretamente proporcional ao cubo de sua distância r do planeta ao Sol, segundo a equação:</h3> <br>
+                <div class="image"><img src="./image/q5.1.png" alt="Fórmula" id="imageQ51"> <br></div>
+                <h3>Como a massa de qualquer planeta do Sistema Solar é muito menor do que a massa do Sol (mplaneta << MSol), ela pode ser desprezada na equação. Além disso, se o período P for medido em anos terrestres e a distância r ao Sol for medida em Unidades Astronômicas (UA), que é a distância média da Terra ao Sol, então essa equação ficará simplesmente: P<sup>2</sup> = r<sup>3</sup> </h3><br>
+                <h3>Suponha que o recém descoberto Planeta OBA esteja a uma distância ao Sol 100 vezes maior do que a distância da Terra ao Sol, como mostrado na figura a seguir, fora de escala.</h3> <br>
+                <div class="image"><img src="./image/q5.2.png" alt="Esquema da 3° Lei de Kepler" id="imageQ52"> <br></div>
+                <h3>Sendo assim, assinale a opção que traz o período de revolução do Planeta OBA em torno do Sol:</h3> <br>
+                <label><input type="radio" name="q5" value="A" onclick="desabilitarOptions('q5'), playSound()"> 100 anos</label> <br>
+                <label><input type="radio" name="q5" value="B" onclick="desabilitarOptions('q5'), playSound()"> 316 anos</label> <br>
+                <label><input type="radio" name="q5" value="C" onclick="desabilitarOptions('q5'), playSound()"> 1000 anos</label> <br>
+                <label><input type="radio" name="q5" value="D" onclick="desabilitarOptions('q5'), playSound()"> 3 162 anos</label> <br>
+                
+                <label><input type="radio" name="q5" value="E" onclick="desabilitarOptions('q5'), playSound()"> 10 000 anos</label>
+            </div>
+
+            <!-- Química (Geometria Molecular) -->
+            <div class="question">
+                <h3>Questão 6: O trióxido de enxofre (SO<sub>3</sub>) o hexafluoreto de enxofre (SF<sub>6</sub>) são compostos utilizados na produção de materiais avançados. Quais são as geometrias moleculares dessas duas substâncias?</h3> <br>
+                <div class="image"><img src="./image/q6.png" alt="Tabela peridódica dos elementos" id="imageQ6"> <br></div>
+                <label><input type="radio" name="q6" value="A" onclick="desabilitarOptions('q6'), playSound()"> SO<sub>3</sub> é trigonal plana, e SF<sub>6</sub> é bipiramidal trigonal</label> <br>
+                <label><input type="radio" name="q6" value="B" onclick="desabilitarOptions('q6'), playSound()"> SO<sub>3</sub> é tetraédrica, e SF<sub>6</sub> é bipiramidal trigonal</label> <br>
+                <label><input type="radio" name="q6" value="C" onclick="desabilitarOptions('q6'), playSound()"> SO<sub>3</sub> é trigonal plana, e SF<sub>6</sub> é octaédrica</label> <br>
+                <label><input type="radio" name="q6" value="D" onclick="desabilitarOptions('q6'), playSound()"> SO<sub>3</sub> é piramidal, e SF<sub>6</sub> é tetraédrica</label> <br>
+                
+                <label><input type="radio" name="q6" value="E" onclick="desabilitarOptions('q6'), playSound()"> SO<sub>3</sub> é linear, e SF<sub>6</sub> é octaédrica</label>
+            </div>
+
+            <!-- Nanotecnologia (Efeito Tyndall) -->
+            <div class="question">
+                <h3>Questão 7: Pesquisadores da área de nanotecnologia têm desenvolvido diversos sistemas coloidais contendo nanopartículas metálicas suspensas em solução aquosa, como a prata e o ouro. Esses sistemas apresentam propriedades ópticas distintas devido à dispersão da luz pelas partículas em suspensão.</h3><br>
+                <h3>Um exemplo é o efeito Tyndall, observado quando um feixe de luz atravessa um meio coloidal, tornando-se visível devido à dispersão provocada pelas partículas. Esse fenômeno não ocorre em soluções verdadeiras, em que as partículas possuem tamanho molecular e não desviam significativamente a luz. </h3><br>
+                <h3>Considerando esse contexto, um laboratório criou um colóide de nanopartículas de prata em água para ser utilizado como biossensor em testes de detecção rápida de contaminantes. Durante o processo de caracterização, um pesquisador direcionou um feixe de laser verde sobre a amostra. Observou-se claramente o caminho da luz dentro do líquido.</h3> <br>
+                <div class="image"><img src="./image/q7.png" alt="Efeito Tyndall" id="imageQ7"> <br></div>
+                <h3>Com base nessas informações, assinale a alternativa correta:</h3> <br>
+                <label><input type="radio" name="q7" value="A" onclick="desabilitarOptions('q7'), playSound()"> O efeito observado indica que se trata de uma solução verdadeira, pois a luz se dispersa em nível molecular.</label> <br>
+                <label><input type="radio" name="q7" value="B" onclick="desabilitarOptions('q7'), playSound()"> O feixe de laser só pôde ser visualizado devido ao efeito Tyndall, característico de sistemas coloidais.</label> <br>
+                <label><input type="radio" name="q7" value="C" onclick="desabilitarOptions('q7'), playSound()"> A ausência do efeito Tyndall confirmaria que as nanopartículas estão presentes em grande quantidade no meio.</label> <br>
+                <label><input type="radio" name="q7" value="D" onclick="desabilitarOptions('q7'), playSound()"> O efeito Tyndall ocorre apenas em misturas heterogêneas macroscópicas, como água com areia.</label> <br>
+                
+                <label><input type="radio" name="q7" value="E" onclick="desabilitarOptions('q7'), playSound()"> A eletronegatividade e a colisão entre as nanopartículas garantem a dispersão da luz, no modelo monoclínico dos bravais.</label>
+            </div>
+
+            <!-- Biologia (Citologia) -->
+            <div class="question">
+                <h3>Questão 8: Vespas e abelhas são insetos sociais fundamentais para o equilíbrio ecológico, atuando, respectivamente, no controle de populações de outros artrópodes e na polinização de plantas. Em ambas as espécies, o voo exige alto gasto energético, sustentado por intensos processos metabólicos em suas células musculares.</h3> <br>
+                <div class="image"><img src="./image/q8.jpg" alt="Vespa e abelha" id="imageQ8"> <br></div>
+                <h3>Esse gasto energético está diretamente relacionado à atividade de qual organela celular?</h3> <br>
+                <label><input type="radio" name="q8" value="A" onclick="desabilitarOptions('q8'), playSound()"> Lisossomos, responsáveis pela digestão intracelular de nutrientes.</label> <br>
+                <label><input type="radio" name="q8" value="B" onclick="desabilitarOptions('q8'), playSound()"> Ribossomos, responsáveis pela síntese de proteínas contráteis do músculo.</label> <br>
+                <label><input type="radio" name="q8" value="C" onclick="desabilitarOptions('q8'), playSound()"> Mitocôndrias, responsáveis pela respiração celular e produção de ATP.</label> <br>
+                <label><input type="radio" name="q8" value="D" onclick="desabilitarOptions('q8'), playSound()"> Complexo golgiense, responsável pela secreção de enzimas digestivas.</label> <br>
+                
+                <label><input type="radio" name="q8" value="E" onclick="desabilitarOptions('q8'), playSound()"> Centríolos, responsáveis pela divisão celular durante a reprodução.</label>
+            </div>
+
+            <!-- Geologia (Eras Geológicas) -->
+            <div class="question">
+                <h3>Questão 9: Durante a história da Terra, diferentes eras geológicas marcaram eventos significativos na evolução da vida e na formação dos continentes. Sobre essas eras, assinale a alternativa correta:</h3> <br>
+                <label><input type="radio" name="q9" value="A" onclick="desabilitarOptions('q9'), playSound()"> O Período Cretáceo pertence à Era Paleozoica e foi caracterizado pelo surgimento dos primeiros peixes.</label> <br>
+                <label><input type="radio" name="q9" value="B" onclick="desabilitarOptions('q9'), playSound()"> A Era Mesozoica é conhecida como a "Era dos Dinossauros" e ocorreu entre aproximadamente 252 e 66 milhões de anos atrás.</label> <br>
+                <label><input type="radio" name="q9" value="C" onclick="desabilitarOptions('q9'), playSound()"> A Era Cenozoica precedeu a Era Mesozoica e é marcada pela diversificação dos répteis.</label> <br>
+                <label><input type="radio" name="q9" value="D" onclick="desabilitarOptions('q9'), playSound()"> A Era Paleozoica foi responsável apenas pela formação da crosta terrestre, sem desenvolvimento significativo da vida.</label> <br>
+                
+                <label><input type="radio" name="q9" value="E" onclick="desabilitarOptions('q9'), playSound()"> A Terra Azoica, conhecida como “Pós-biótica”, se caracteriza pela formação da espécie do gênero “homo”, como o erectus e os neandertais.</label>
+            </div>
+
+            <!-- Paleontologia (Dinossauros) -->
+            <div class="question">
+                <h3>Questão 10: Durante o período Cretáceo, há cerca de 100 milhões de anos, a região que hoje conhecemos como Patagônia era formada por florestas abertas e áreas de rios e lagos, abrigando uma grande variedade de dinossauros. Entre eles estava o Patagotitan, um dos maiores saurópodes já descobertos. Esses gigantescos herbívoros se alimentavam da vegetação abundante e, ao se movimentarem em grupos, ajudavam a moldar a paisagem e o ecossistema local.</h3> <br>
+                <div class="image"><img src="./image/q10.png" alt="Patagotitan" id="imageQ10"> <br></div>
+                <h3>Considerando o papel ecológico do Patagotitan e as interações com seu ambiente, assinale a alternativa mais adequada:</h3> <br>
+                <label><input type="radio" name="q10" value="A" onclick="desabilitarOptions('q10'), playSound()"> O Patagotitan era um herbívoro de grande porte que, ao consumir grandes volumes de vegetação, reduzia a diversidade de espécies de plantas, limitando o surgimento de novas espécies.</label> <br>
+                <label><input type="radio" name="q10" value="B" onclick="desabilitarOptions('q10'), playSound()"> Ao se alimentar e se locomover em grupos, o Patagotitan contribuía para a dispersão de sementes, manutenção de clareiras e caminhos ecológicos, beneficiando várias espécies do ecossistema.</label> <br>
+                <label><input type="radio" name="q10" value="C" onclick="desabilitarOptions('q10'), playSound()"> Como herbívoro, seu impacto no ecossistema era mínimo, pois a vegetação era tão abundante que sua alimentação não alterava significativamente a paisagem nem influenciava outras espécies.</label> <br>
+                <label><input type="radio" name="q10" value="D" onclick="desabilitarOptions('q10'), playSound()"> Apesar de ser um saurópode gigante, o Patagotitan era um predador oportunista, regulando populações de dinossauros herbívoros menores e evitando superpopulação.</label> <br>
+                
+                <label><input type="radio" name="q10" value="E" onclick="desabilitarOptions('q10'), playSound()"> A habilidade predatória, característica de saurópodes, foi um elemento fundamental para as tranformações do meio no qual Patagotitan e outros dinossauros da Paragonia estavam inseridos.</label>
+            </div>
+            <br>
+            <button type="button" id="submitQuizId" onclick="submitQuiz()">Enviar respostas</button> <br><br>
+            <button type="button" id="resetButton" onclick="resetQuiz()" disabled>Responder novamente</button>
+        </form>
+
+        <audio src="./sounds/congratulations.mp3" id="congratulations" preload="auto"></audio>
+        <audio src="./sounds/error.mp3" id="error" preload="auto"></audio>
+        <audio src="./sounds/seleciona.mp3" id="selecionaSom" preload="auto"></audio>
+
+        <section id="resultado"></section>
+    </main>
+<!-- --------------------- -->
+    <footer>
+        <p>&copy; Miguel Cabral da Silva</p>
+    </footer>
+</body>
+</html>

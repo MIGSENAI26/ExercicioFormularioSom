@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fonte Padrão: */
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+:root{
+    --fontTitle: "Bebas Neue", sans-serif;
+    --fontPadrao: "Roboto Mono", monospace;
+    --cor0: black;
+    --cor1: white;
+    --corTema0: rgb(0, 78, 78);
+    --corTema1: aqua;
+    --corDisabled: rgb(172, 172, 172);
+}
+
+body{
+    font-family: var(--fontPadrao);
+    background-color: var(--corTema0);
+}
+
+header{
+    width: 100%;
+    height: 180px;
+    background-color: var(--cor0);
+    font-family: var(--fontTitle);
+    font-size: 42px;
+    color: var(--corTema1);
+    text-align: center;
+}
+
+header h1{
+    padding-top: 35px;
+}
+
+main{
+    margin: auto;
+    background-color: var(--cor0);
+    width: 1000px;
+    margin-top: 55px;
+    margin-bottom: 30px;
+    color: var(--cor1);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+footer{
+    width: 100%;
+    height: 65px;
+    background-color: var(--cor0);
+    color: var(--corTema1);
+    text-align: center;
+}
+
+footer p{
+    padding-top: 20px;
+}
+
+main h2{
+    font-size: 32px;
+    color: var(--corTema1);
+    text-align: center;
+}
+
+main h3{
+    font-size: 23px;
+}
+
+label{
+    font-size: 21px;
+}
+
+#imageQ2{
+    width: 600px;
+    border: 5px solid var(--corTema1);
+}
+
+#imageQ4{
+    width: 300px;
+    border: 5px solid var(--corTema1);
+}
+
+#imageQ51{
+    width: 300px;
+    border: 5px solid var(--corTema1);
+}
+
+#imageQ52{
+    width: 400px;
+    border: 5px solid var(--corTema1);
+}
+
+#imageQ6{
+    width: 800px;
+    border: 5px solid var(--corTema1);
+}
+
+#imageQ7{
+    width: 450px;
+    border: 5px solid var(--corTema1);
+}
+
+#imageQ8{
+    width: 600px;
+    border: 5px solid var(--corTema1);
+}
+
+#imageQ10{
+    width: 600px;
+    border: 5px solid var(--corTema1);
+}
+
+.image{
+    text-align: center;
+    margin: 10px 0;
+}
+
+main p{
+    color: var(--corTema1);
+}
+
+.question{
+    border: 3px solid var(--corTema1);
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+button{
+    width: 100%;
+    height: 45px;
+    background-color: var(--corTema0);
+    font-size: 18px;
+    color: var(--cor1);
+}
+
+button:hover{
+    background-color: var(--corTema1);
+    color: var(--cor0);
+    cursor: pointer;
+}
+
+button:disabled{
+    background-color: var(--corDisabled);
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+#resultado{
+    margin-top: 20px;
+    font-size: 18px;
+    text-align: center;
+}
