@@ -40,11 +40,11 @@ function submitQuiz(){
     resultado.innerHTML = `Você acertou ${score} de 10 perguntas`;
 
     if (score >= 7){
-        const venceuSom = document.getElementById("venceuSom");
+        const congratulations = document.getElementById("congratulations");
         congratulations.play();
     }
     else{
-        const perdeuSom = document.getElementById("perdeuSom");
+        const error = document.getElementById("error");
         error.play();
     }
 
